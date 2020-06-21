@@ -6,7 +6,7 @@ _Platzhalter für Bild_
 Das Projekt umfasst folgende Punkte
 
 
-[[Aufgabenstellung]]
+[[1.Aufgabenstellung]]
 Einführung in unsere Idee
 Projektteilnehmer & Verantwortlichkeiten
 Projektvorgehen
