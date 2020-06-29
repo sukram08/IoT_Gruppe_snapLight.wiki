@@ -1,1 +1,21 @@
-Welcome to the IoT_SS2020_GruppeBeste wiki!
+Herzlich willkommen auf der Seite der Gruppe: _Lorem ipsum_. Dieses Repository stellt die Dokumentation für die Mastervorlesung - Internet of Things am Hermann Hollerith Zentrum dar. Folglich finden Sie hier die alle Dokumente rund um das Thema: _hier vorgegebenes Thema angeben_
+
+![SnapLight](https://user-images.githubusercontent.com/64783641/86002276-6aaa2500-ba10-11ea-9e37-ee0bd56858f5.png)
+
+
+Das Projekt umfasst folgende Punkte
+
+
+* [[01.Aufgabenstellung]]
+* [[02.Einführung in unsere Idee]]
+* [[03.Projektteilnehmer & Verantwortlichkeiten]]
+* [[04.Projektvorgehen]]
+* [[05.Projektziel & Minimal Viable Product (MVP)]]
+* [[06.Grobkonzept]]
+* [[07.Versuchsaufbau]]
+* [[08.Service Design]]
+* [[09.IoT-Prinzipien]]
+* [[10.Architektur]]
+* [[11.Implementierung]]
+* [[12.Ausblick]]
+* [[13.Präsentation und Erklärvideo]]
