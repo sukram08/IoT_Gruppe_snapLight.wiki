@@ -2,7 +2,7 @@ Herzlich willkommen auf der Seite der Gruppe: "snapLight - An IoT Sharing and En
 
 ![SnapLight](https://user-images.githubusercontent.com/64783641/86002276-6aaa2500-ba10-11ea-9e37-ee0bd56858f5.png)
 
-
+![SnapLight]
 Das Projekt umfasst folgende Punkte
 
 
