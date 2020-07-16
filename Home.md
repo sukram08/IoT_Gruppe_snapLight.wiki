@@ -5,17 +5,14 @@ Herzlich willkommen auf der Seite der Gruppe: "snapLight - An IoT Sharing and En
 ![SnapLight]
 Das Projekt umfasst folgende Punkte
 
-
-* [[01.Aufgabenstellung]]
-* [[02.Einführung in unsere Idee]]
-* [[03.Projektteilnehmer & Verantwortlichkeiten]]
-* [[04.Projektvorgehen]]
-* [[05.Projektziel & Minimal Viable Product (MVP)]]
-* [[06.Grobkonzept]]
-* [[07.Versuchsaufbau]]
-* [[07.Service Design]]
-* [[08.IoT-Prinzipien]]
-* [[09.Architektur]]
-* [[11.Implementierung]]
-* [[12.Ausblick]]
-* [[13.Präsentation und Erklärvideo]]
+* [01. Einführung in unsere Idee](https://github.com/sukram08/IoT_Gruppe_snapLight/wiki/01.-Einf%C3%BChrung-in-unsere-Idee)
+* [02.Projektteilnehmer & Verantwortlichkeiten](https://github.com/sukram08/IoT_Gruppe_snapLight/wiki/02.Projektteilnehmer-&-Verantwortlichkeiten)
+* [03. Projektvorgehen](https://github.com/sukram08/IoT_Gruppe_snapLight/wiki/03.-Projektvorgehen)
+* [04. Projektziel & Minimal Viable Product (MVP) & Mockups](https://github.com/sukram08/IoT_Gruppe_snapLight/wiki/04.-Projektziel-&-Minimal-Viable-Product-(MVP)-&-Mockups)
+* [05. IoT Prinzipien & Medien Brüche](https://github.com/sukram08/IoT_Gruppe_snapLight/wiki/05.-IoT-Prinzipien-&-Medien-Br%C3%BCche)
+* [06. Projektziel & Minimal Viable Product (MVP)](https://github.com/sukram08/IoT_Gruppe_snapLight/wiki/05.-IoT-Prinzipien-&-Medien-Br%C3%BCche)
+* [07. Service Design](https://github.com/sukram08/IoT_Gruppe_snapLight/wiki/05.-IoT-Prinzipien-&-Medien-Br%C3%BCche)
+* [08. Architektur](https://github.com/sukram08/IoT_Gruppe_snapLight/wiki/05.-IoT-Prinzipien-&-Medien-Br%C3%BCche)
+* [09. Value Proposition und Business Model Canvas](https://github.com/sukram08/IoT_Gruppe_snapLight/wiki/05.-IoT-Prinzipien-&-Medien-Br%C3%BCche)
+* [10. Konzeption und Videoproduktion](https://github.com/sukram08/IoT_Gruppe_snapLight/wiki/05.-IoT-Prinzipien-&-Medien-Br%C3%BCche)
+* [11. Ausblick](https://github.com/sukram08/IoT_Gruppe_snapLight/wiki/05.-IoT-Prinzipien-&-Medien-Br%C3%BCche)
