@@ -7,7 +7,7 @@ Das Projekt umfasst folgende Punkte
 * [01. Einführung in unsere Idee](https://github.com/sukram08/IoT_Gruppe_snapLight/wiki/01.-Einf%C3%BChrung-in-unsere-Idee)
 * [02.Projektteilnehmer & Verantwortlichkeiten](https://github.com/sukram08/IoT_Gruppe_snapLight/wiki/02.Projektteilnehmer-&-Verantwortlichkeiten)
 * [03. Projektvorgehen](https://github.com/sukram08/IoT_Gruppe_snapLight/wiki/03.-Projektvorgehen)
-* [04. Projektziel & Minimal Viable Product (MVP) & Mockups](https://github.com/sukram08/IoT_Gruppe_snapLight/wiki/04.-Projektziel-&-Minimal-Viable-Product-(MVP)-&-Mockups)
+* [04. Projektziel & Minimal Viable Product (MVP) & Mockups](https://github.com/sukram08/IoT_Gruppe_snapLight/wiki/04.-Projektziel-&-Minimal-Viable-Product-(MVP))
 * [05. IoT Prinzipien & Medien Brüche](https://github.com/sukram08/IoT_Gruppe_snapLight/wiki/05.-IoT-Prinzipien-&-Medien-Br%C3%BCche)
 * [06. Projektziel & Minimal Viable Product (MVP)](https://github.com/sukram08/IoT_Gruppe_snapLight/wiki/05.-IoT-Prinzipien-&-Medien-Br%C3%BCche)
 * [07. Service Design](https://github.com/sukram08/IoT_Gruppe_snapLight/wiki/05.-IoT-Prinzipien-&-Medien-Br%C3%BCche)
